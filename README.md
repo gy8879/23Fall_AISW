@@ -82,7 +82,7 @@ Weighted F1-score: 0.87
 특히 Precision, Recall, F1-score의 차이가 기억나지 않아 별도로 정리했다.
 
 - 기술 블로그: [Precision, Recall, F1-score 정리](https://gywjdstudy.tistory.com/92)
-- 발표 자료: [프로젝트 발표 PPT](./presentation.pptx)
+- 발표 자료: [프로젝트 발표 PPT](./AISW_presentation.pptx)
 
 ## 7. 파일 설명
 
